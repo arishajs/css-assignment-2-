@@ -1,0 +1,148 @@
+:root {
+    --primary: #c6976d;
+    --dark: #121212;
+    --glass: rgba(255, 255, 255, 0.03);
+    --white: #ffffff;
+  }
+  
+  .github-showcase {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: radial-gradient(circle at center, #1a1a1a 0%, #000 100%);
+    font-family: 'Inter', sans-serif;
+  }
+  
+  /* Main Flex Container */
+  .ultra-card {
+    display: flex;
+    width: 800px;
+    height: 480px;
+    background: #181818;
+    border-radius: 32px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 50px 100px rgba(0,0,0,0.5);
+  }
+  
+  /* Image Section - Flex Centering */
+  .visual-flex {
+    display: flex;
+    flex: 1.1;
+    position: relative;
+    overflow: hidden;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .visual-flex img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+  }
+  
+  .ultra-card:hover .visual-flex img {
+    transform: scale(1.1);
+  }
+  
+  .overlay-badge {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    padding: 8px 16px;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    color: var(--primary);
+    border-radius: 12px;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+  }
+  
+  /* Information Side - Vertical Flex */
+  .info-flex {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 40px;
+    justify-content: space-between; /* Important for clean spacing */
+  }
+  
+  .top-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    font-weight: bold;
+  }
+  
+  .tag { color: var(--primary); }
+  .stock { color: #4ade80; }
+  
+  .main-title h1 {
+    font-size: 3rem;
+    margin: 10px 0;
+    color: var(--white);
+    line-height: 1;
+  }
+  
+  .main-title p {
+    color: #a1a1a1;
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+  
+  /* Spec Bar - Flex Row */
+  .spec-item {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .spec-item span { color: var(--white); font-size: 0.8rem; }
+  
+  .bar-flex {
+    width: 100%;
+    height: 4px;
+    background: #333;
+    border-radius: 2px;
+  }
+  
+  .fill {
+    height: 100%;
+    background: var(--primary);
+    border-radius: 2px;
+    box-shadow: 0 0 10px var(--primary);
+  }
+  
+  /* Footer - Flex Horizontal */
+  .footer-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .price-wrap { color: var(--white); }
+  .currency { font-size: 1rem; color: var(--primary); vertical-align: top; }
+  .amount { font-size: 2rem; font-weight: 800; }
+  
+  .cart-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--white);
+    color: var(--dark);
+    border: none;
+    padding: 14px 24px;
+    border-radius: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .cart-btn:hover {
+    background: var(--primary);
+    color: white;
+    transform: translateY(-5px);
+  }
